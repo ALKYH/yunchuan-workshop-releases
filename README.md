@@ -10,7 +10,7 @@
   <a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.14.0/yunchuan-0.14.0-ios-selfsigned.ipa"><strong>下载 iOS 版 ↓</strong></a>
  　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.11.0/yunchuan-0.11.0.apk"><strong>下载 Android 版 ↓</strong></a>
   <br>
-  <sub><a href="#安装与校验">安装与校验</a>
+  <sub><a href="#备用下载">大陆备用下载</a>　·　<a href="#安装与校验">安装与校验</a>
  　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases">全部版本</a></sub>
 </p>
 
@@ -107,9 +107,35 @@
 
 两个平台都能体验前两章。iOS [v0.14.0](https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v0.14.0) 新增蓝图命名存档、换图前自动备份和全厂复验。Android 当前发布到 [v0.11.0](https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v0.11.0)，暂不含这三项功能。
 
+## 备用下载
+
+GitHub 下载慢时，在对应设备这一行任选一条线路。前两条共用 GH-Proxy 服务，若都打不开，可以试第三条。
+
+| 体验版 | 镜像 1 | 镜像 2 | 镜像 3 |
+| --- | --- | --- | --- |
+| iOS v0.14.0 | [线路一](https://gh-proxy.com/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.14.0/yunchuan-0.14.0-ios-selfsigned.ipa) | [线路二](https://gh-proxy.org/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.14.0/yunchuan-0.14.0-ios-selfsigned.ipa) | [线路三](https://ghproxy.monkeyray.net/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.14.0/yunchuan-0.14.0-ios-selfsigned.ipa) |
+| Android v0.11.0 | [线路一](https://gh-proxy.com/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.11.0/yunchuan-0.11.0.apk) | [线路二](https://gh-proxy.org/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.11.0/yunchuan-0.11.0.apk) | [线路三](https://ghfile.geekertao.top/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.11.0/yunchuan-0.11.0.apk) |
+
+[通过 GH-Proxy 查找历史版本](https://gh-proxy.com/#https://github.com/ALKYH/yunchuan-workshop-releases) · [GitHub 原站](https://github.com/ALKYH/yunchuan-workshop-releases/releases)
+
+第三方镜像的可用性随地区和网络变化。下载公开安装包无需登录。安装或重签前，请按下方说明核对文件。
+
+<details>
+<summary>查看这两个安装包的 SHA-256 校验值</summary>
+
+```text
+yunchuan-0.14.0-ios-selfsigned.ipa
+88d0582a3d859f273da69ee726b18aa6141a9c4d69ac03ae28053b47a0e80747
+
+yunchuan-0.11.0.apk
+f066a71ce524b8e0c44263030d50cef4d08c0155d3933374f5c95f9049d1c6e4
+```
+
+</details>
+
 ## 安装与校验
 
-1. 下载上表中的安装包和同一版本的 `SHA256SUMS`。从[历史版本](https://github.com/ALKYH/yunchuan-workshop-releases/releases)下载时，展开 **Assets**，按文件后缀选择。
+1. 在「选择体验版」中下载安装包和同一版本的 `SHA256SUMS`，或用上方镜像下载并展开校验值。从[历史版本](https://github.com/ALKYH/yunchuan-workshop-releases/releases)下载时，展开 **Assets**，按文件后缀选择。
 2. 在安装或重签前计算原文件的 SHA-256，与校验文件中**同名文件**那一行逐位比对。如果不一致，请丢弃该文件并重新下载。
 3. **Android** 在设备上打开 APK，按系统提示安装。**iPhone / iPad** 的 IPA 使用自签名，需先用自己的 Apple 开发身份和匹配设备的描述文件重签，再安装到 arm64 真机。
 
