@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/cover.svg" width="100%" alt="云川工坊 · 从一根信号线，到一座电机厂">
+  <a href="https://fastly.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/cover.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/cover.png" width="100%" alt="云川工坊 · 从一根信号线，到一座电机厂"></a>
 </p>
 
 <p align="center">
@@ -29,9 +29,9 @@
 **这是你在云川电机厂接的第一件活。** 拖一台设备到画板上，接好线，试着把铜线拉紧一点，再松一点。等看板上的八次读数都能和小林手里的表对上，他总算可以下班了。
 
 <p align="center">
-  <a href="images/buffer.png"><img src="images/buffer.png" width="31%" alt="峰值进料实验，观察临时仓位对交付量的影响"></a>
-  <a href="images/factory.png"><img src="images/factory.png" width="31%" alt="相机并网，查看蓝图上的张力读数、控制指令和订单"></a>
-  <a href="images/review.png"><img src="images/review.png" width="31%" alt="全厂复验，用当前蓝图复测十次交付的二十批工况"></a>
+  <a href="https://fastly.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/buffer.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/buffer.png" width="31%" alt="峰值进料实验，观察临时仓位对交付量的影响"></a>
+  <a href="https://fastly.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/factory.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/factory.png" width="31%" alt="相机并网，查看蓝图上的张力读数、控制指令和订单"></a>
+  <a href="https://fastly.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/review.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/review.png" width="31%" alt="全厂复验，用当前蓝图复测十次交付的二十批工况"></a>
   <br>
   <sub>给线坯腾个地方　·　装上质检相机　·　再试一次车</sub>
 </p>
@@ -91,9 +91,9 @@
 试车停下时，打开「数据」，选中出错的那一拍，在「本拍消息」里点「慢放本拍」。顺着消息走一遍，看看哪一步和你想的不一样。
 
 <p align="center">
-  <a href="images/map.png"><img src="images/map.png" width="31%" alt="第一章工厂交付路线，现场与分厂可以分头建设"></a>
-  <a href="images/replay.png"><img src="images/replay.png" width="31%" alt="第 2 拍丢帧后等待 4 毫秒，随后重发并收到确认"></a>
-  <a href="images/save.png"><img src="images/save.png" width="31%" alt="为不同方案命名存档，再读回改造前的画板"></a>
+  <a href="https://fastly.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/map.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/map.png" width="31%" alt="第一章工厂交付路线，现场与分厂可以分头建设"></a>
+  <a href="https://fastly.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/replay.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/replay.png" width="31%" alt="第 2 拍丢帧后等待 4 毫秒，随后重发并收到确认"></a>
+  <a href="https://fastly.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/save.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/save.png" width="31%" alt="为不同方案命名存档，再读回改造前的画板"></a>
 </p>
 
 </details>
