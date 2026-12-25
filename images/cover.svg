@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 320" width="1120" height="320" role="img" aria-labelledby="title description">
+  <title id="title">云川工坊 · Yunchuan Workshop</title>
+  <desc id="description">从一根信号线，到一座电机厂。张力探头将测量值送上看板，控制器通过绿色线路调节绕线机。</desc>
+  <defs>
+    <linearGradient id="blueprint" x1="0" y1="0" x2="1" y2=".3">
+      <stop stop-color="#0d273b"/><stop offset="1" stop-color="#133c51"/>
+    </linearGradient>
+    <linearGradient id="copper" x2="0" y2="1">
+      <stop stop-color="#ff9c43"/><stop offset=".28" stop-color="#ffcc70"/><stop offset=".55" stop-color="#f59740"/><stop offset="1" stop-color="#cf6225"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle fill="#7fbed4" opacity=".22" cx="10" cy="10" r="1.3"/>
+    </pattern>
+    <pattern id="ribs" width="7" height="8" patternUnits="userSpaceOnUse">
+      <path d="M2 0v8" stroke="#9b481f" stroke-opacity=".58" stroke-width="1.8"/>
+    </pattern>
+    <g id="roller">
+      <circle r="8" fill="#81a9bd"/><circle r="3" fill="#163b50"/>
+    </g>
+    <g id="plug">
+      <circle r="7.5" fill="#102d42" stroke="currentColor" stroke-width="3"/><circle r="2.6" fill="currentColor"/>
+    </g>
+    <g id="parcel">
+      <rect width="59" height="47" rx="6" fill="#e8af68"/>
+      <rect x="36" width="23" height="47" rx="5" fill="#b97b48"/>
+      <path d="M12 0h11v16l-5.5-3-5.5 3z" fill="#ffda99"/>
+      <path d="M7 36h15" stroke="#845530" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect width="1120" height="320" rx="24" fill="url(#blueprint)"/>
+  <rect width="1120" height="320" rx="24" fill="url(#grid)"/>
+  <g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+    <g transform="translate(65 66)">
+      <rect width="12" height="12" rx="3" fill="#6ee6bf"/>
+      <text x="25" y="13" font-family="Arial,sans-serif" font-weight="700" font-size="17" letter-spacing="3" fill="#89e7d4">YUNCHUAN WORKSHOP</text>
+      <text x="-4" y="111" font-size="81" font-weight="800" letter-spacing="5" fill="#f7fbfe">云川工坊</text>
+      <text x="1" y="168" font-size="29" font-weight="500" letter-spacing="1" fill="#b6d8e6">从一根信号线，到一座电机厂</text>
+    </g>
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M520 231h585" stroke="#072132" stroke-width="37"/>
+    <rect x="510" y="212" width="594" height="40" rx="20" fill="#234d63" stroke="#6191a5" stroke-width="3"/>
+    <g>
+      <use href="#roller" x="536" y="232"/><use href="#roller" x="569" y="232"/><use href="#roller" x="602" y="232"/>
+      <use href="#roller" x="635" y="232"/><use href="#roller" x="668" y="232"/><use href="#roller" x="701" y="232"/>
+      <use href="#roller" x="734" y="232"/><use href="#roller" x="767" y="232"/><use href="#roller" x="800" y="232"/>
+      <use href="#roller" x="833" y="232"/><use href="#roller" x="866" y="232"/><use href="#roller" x="899" y="232"/>
+      <use href="#roller" x="932" y="232"/><use href="#roller" x="965" y="232"/><use href="#roller" x="998" y="232"/>
+      <use href="#roller" x="1031" y="232"/><use href="#roller" x="1064" y="232"/>
+    </g>
+    <use href="#parcel" x="545" y="164"/><use href="#parcel" x="996" y="164"/>
+    <path d="M580 277h434m-13-8 13 8-13 8" fill="none" stroke="#f6af58" stroke-width="4"/>
+    <path d="M627 148h100m117 27h51" stroke="#e3ebf3" stroke-width="8"/>
+    <g transform="translate(684 115)">
+      <rect x="0" y="21" width="173" height="67" rx="13" fill="#292d3b"/>
+      <rect x="27" y="11" width="113" height="61" rx="6" fill="url(#copper)"/>
+      <rect x="27" y="11" width="113" height="61" rx="6" fill="url(#ribs)"/>
+      <rect x="14" width="17" height="85" rx="7" fill="#bddeef"/>
+      <rect x="135" width="17" height="85" rx="7" fill="#bddeef"/>
+      <rect x="-10" y="21" width="30" height="71" rx="8" fill="#6388a8"/>
+      <rect x="146" y="21" width="31" height="71" rx="8" fill="#6388a8"/>
+      <circle cx="5" cy="39" r="7" fill="#28485f"/><circle cx="161" cy="39" r="7" fill="#28485f"/>
+      <rect x="-15" y="82" width="197" height="15" rx="6" fill="#a2cada"/>
+    </g>
+    <g transform="translate(609 87)">
+      <rect x="7" y="43" width="22" height="24" rx="7" fill="#91bed4"/>
+      <rect width="36" height="49" rx="10" fill="#cde7f4"/>
+      <path d="M8 36h20" stroke="#5e90af" stroke-width="4"/>
+      <circle cx="18" cy="18" r="8" fill="#19547b"/><circle cx="18" cy="18" r="4" fill="#58c0ff"/>
+    </g>
+    <rect x="889" y="144" width="58" height="57" rx="12" fill="#8cb4ce"/>
+    <path d="M903 155v35m11-35v35m11-35v35m11-35v35" stroke="#386582" stroke-width="5"/>
+    <rect x="882" y="199" width="72" height="13" rx="4" fill="#bde3f2"/>
+    <rect x="898" y="118" width="40" height="29" rx="5" fill="#bedced"/>
+    <rect x="732" y="31" width="112" height="66" rx="12" fill="#b5daea"/>
+    <rect x="741" y="40" width="94" height="48" rx="6" fill="#0c293e"/>
+    <path d="M751 67h15l10-13 12 23 12-17 6 7h18" fill="none" stroke="#60e5c7" stroke-width="4"/>
+    <g transform="translate(972 32)">
+      <rect width="79" height="67" rx="11" fill="#a5c8dc"/>
+      <rect x="9" y="10" width="61" height="12" rx="4" fill="#274c66"/>
+      <circle cx="19" cy="16" r="3.5" fill="#6df3b5"/>
+      <path d="M13 35h53M13 45h53M13 55h53" stroke="#436782" stroke-width="5" stroke-dasharray="4 6"/>
+    </g>
+    <g color="#57bcff">
+      <path d="M627 87V64c0-9 6-15 15-15h90m112 15h128" stroke="currentColor" stroke-width="4" fill="none"/>
+      <path d="m677 42 12 7-12 7m222 1 12 7-12 7" stroke="currentColor" fill="none" stroke-width="4"/>
+      <use href="#plug" x="627" y="87"/><use href="#plug" x="732" y="49"/><use href="#plug" x="844" y="64"/><use href="#plug" x="972" y="64"/>
+    </g>
+    <g color="#57e1ac">
+      <path d="M1012 99v17q0 16-16 16h-58m37-7-12 7 12 7" fill="none" stroke-width="4" stroke="currentColor"/>
+      <use href="#plug" x="1012" y="99"/><use href="#plug" x="938" y="132"/>
+    </g>
+  </g>
+</svg>
