@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v1.1.0"><strong>v1.1.0</strong></a>　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0-ios-selfsigned.ipa"><strong>下载 iOS 版 ↓</strong></a>
- 　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0.apk"><strong>下载 Android 版 ↓</strong></a>
+  <a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v1.2.0"><strong>v1.2.0</strong></a>　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.2.0/yunchuan-1.2.0-ios-selfsigned.ipa"><strong>下载 iOS 版 ↓</strong></a>
+ 　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.2.0/yunchuan-1.2.0.apk"><strong>下载 Android 版 ↓</strong></a>
   <br>
   <sub><a href="#备用下载">大陆备用下载</a>　·　<a href="#安装与校验">安装与校验</a>
  　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases">全部版本</a></sub>
@@ -89,6 +89,25 @@
 
 交付第 10 站后，第三章「工业互联网网络」开放。你可以先让老机台开口报数，再沿着这条线查到库门外。临走前别忘了看看分厂的交班簿。刚发出去的一笔记录，怎么出现了两遍？
 
+## 风场捎回来一块铭牌
+
+风场有台电机过热停了。维修师傅把铭牌搁在交班簿上，问小林用的是哪卷铜线。
+
+小林翻到那天的领料单，刚要报卷号，手指停在页边。那里有一行他自己的小字。
+
+**“交班前，临时换过一卷。”**
+
+同一批出厂的八台电机，风场那台是在换卷前绕的，还是换卷后？
+
+交付第 15 站后，带着原来的工厂蓝图走进第四章「工业互联网标识解析」。给每台电机编个号，试试断了电还能不能读出来。等你顺着铭牌查到那卷铜线，记得把当时的张力也抄给师傅。
+
+<p align="center">
+  <a href="images/power-cut-120.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@988a591b1fd59a43cd340c0d7b46515df8a9e27d/images/power-cut-120.png" width="35%" alt="断电后，电机上的主动芯片无法回应读码器"></a>
+  <a href="images/reader-120.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@988a591b1fd59a43cd340c0d7b46515df8a9e27d/images/reader-120.png" width="35%" alt="加装射频标签后，读码器在同一拍读出了 YC/M01"></a>
+  <br>
+  <sub>同一台电机，同一次停电。换一个备查方式，读码器就认出它了。</sub>
+</p>
+
 ---
 
 <details>
@@ -111,17 +130,19 @@
 </details>
 
 <details>
-<summary><strong>小林的慢放笔记 · 看看 15 项技术的三步动画</strong></summary>
+<summary><strong>小林的慢放笔记 · 在设备上看参数怎么起作用</strong></summary>
 
 “包装台一回能包两件。”小林在纸上画了五只小箱子，“头一回剩三只，下一回只来一只。你猜，机器要不要停？”
 
-在「学习」页点技术旁的蓝色播放图标。关掉「连播」，等第一批箱子停稳，数一数传送带上还剩几只，再点下一步。要看清哪封回信先到，可以把那段调到 0.25 倍。回到工厂，试车速度和离开时一样。
+在画板上点设备，改一改上方的设置，下方的「参数演示」就会按新设置重播。等第一批箱子停稳，点暂停，数一数还剩几只。再改一次仓位，点「看变化」，直接跳到两次结果开始不同的那一拍。
+
+四章的 20 组动画都跟着你的设置走。等回信、丢包、重发各占一段，拖动分段条就能来回看。演示默认 2 倍速，可以单独放慢，工厂的试车速度照旧。
 
 <p align="center">
-  <a href="images/tutorial-01-05.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@d711e12b8ef4040bc731288318c1d1594eff9f81/images/tutorial-01-05.png" width="94%" alt="从左到右看砝码换算、包装台余量、水位调节、三次握手和订单分发"></a>
+  <a href="images/tutorial-120.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@988a591b1fd59a43cd340c0d7b46515df8a9e27d/images/tutorial-120.png" width="98%" alt="四章设备面板内的 20 组动画，从张力标定到风场电机追溯"></a>
+  <br>
+  <sub>点图放大，看看同一张画板上，设备各自忙着什么。</sub>
 </p>
-
-[技术 01–05 · 从砝码到工单](images/tutorial-01-05.png)　·　[技术 06–10 · 从让路到授权](images/tutorial-06-10.png)　·　[技术 11–15 · 从读秤到对齐单位](images/tutorial-11-15.png)
 
 </details>
 
@@ -129,12 +150,12 @@
 
 | 设备 | 安装包 | 安装前须知 |
 | --- | --- | --- |
-| iOS 15+ | [v1.1.0 IPA](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0-ios-selfsigned.ipa)<br>18.5 MB | **需要重签**<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/SHA256SUMS) |
-| Android 7.0+ | [v1.1.0 APK](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0.apk)<br>72.0 MB | 调试签名<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/SHA256SUMS) |
+| iOS 15+ | [v1.2.0 IPA](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.2.0/yunchuan-1.2.0-ios-selfsigned.ipa)<br>21.1 MB | **需要重签**<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.2.0/SHA256SUMS) |
+| Android 7.0+ | [v1.2.0 APK](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.2.0/yunchuan-1.2.0.apk)<br>75.8 MB | 同签名可覆盖安装<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.2.0/SHA256SUMS) |
 
-**两个平台均为 [v1.1.0（构建 29）](https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v1.1.0)**，包含三章、15 项技术、46 步实验、60 批基础练习和 15 次工厂交付。三章提供 45 段分步动画、168 组情境提示和 15 道可选例题。工厂支持蓝图存档、读档和全厂复验。
+**两个平台均为 [v1.2.0（构建 33）](https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v1.2.0)**，包含四章、20 项技术、80 批基础练习和 20 次工厂交付。概念实验共 59 步必修、3 步选修。工厂支持蓝图存档、读档和全厂复验。
 
-**已安装早期的 1.1.0？** 重新下载构建 29 即可体验三步动画、温室接线练习和操作音效。点「学习」页上方的扬声器可以调音量或减少动画。
+**从 1.1.0 接着玩**　升级后打开「工厂」，完成第 15 站就能在标题栏切到第四章。新添的 5 次交付沿用原来的蓝图。任务指引里可以直接翻到对应的知识卡，查完再回来接线。
 
 ## 备用下载
 
@@ -142,8 +163,8 @@ GitHub 下载慢时，在对应设备这一行任选一条线路。前两条共�
 
 | 体验版 | 镜像 1 | 镜像 2 | 镜像 3 |
 | --- | --- | --- | --- |
-| iOS v1.1.0 | [线路一](https://gh-proxy.com/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0-ios-selfsigned.ipa) | [线路二](https://gh-proxy.org/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0-ios-selfsigned.ipa) | [线路三](https://ghproxy.monkeyray.net/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0-ios-selfsigned.ipa) |
-| Android v1.1.0 | [线路一](https://gh-proxy.com/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0.apk) | [线路二](https://gh-proxy.org/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0.apk) | [线路三](https://ghfile.geekertao.top/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0.apk) |
+| iOS v1.2.0 | [线路一](https://gh-proxy.com/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.2.0/yunchuan-1.2.0-ios-selfsigned.ipa) | [线路二](https://gh-proxy.org/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.2.0/yunchuan-1.2.0-ios-selfsigned.ipa) | [线路三](https://ghproxy.monkeyray.net/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.2.0/yunchuan-1.2.0-ios-selfsigned.ipa) |
+| Android v1.2.0 | [线路一](https://gh-proxy.com/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.2.0/yunchuan-1.2.0.apk) | [线路二](https://gh-proxy.org/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.2.0/yunchuan-1.2.0.apk) | [线路三](https://ghfile.geekertao.top/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.2.0/yunchuan-1.2.0.apk) |
 
 [通过 GH-Proxy 查找历史版本](https://gh-proxy.com/#https://github.com/ALKYH/yunchuan-workshop-releases) · [GitHub 原站](https://github.com/ALKYH/yunchuan-workshop-releases/releases)
 
@@ -153,11 +174,11 @@ GitHub 下载慢时，在对应设备这一行任选一条线路。前两条共�
 <summary>查看这两个安装包的 SHA-256 校验值</summary>
 
 ```text
-yunchuan-1.1.0-ios-selfsigned.ipa
-6958c93acbf0bf4b0b0ddf8fe858feb7225a57250eea918008d1c99b4c6dc4b0
+yunchuan-1.2.0-ios-selfsigned.ipa
+d1d8bfc7965ec3b8eb607d6925fd82de9196cdd15fb6434b4341701a86ead66c
 
-yunchuan-1.1.0.apk
-bdc0462b68405a684620e2a01018ea5fb7563236f6d4bb2de6b07c57c06081d0
+yunchuan-1.2.0.apk
+35d2179f3cf7c82f6842913063225c3fa31eb50b3fb3e75bb230ebec7cddb9fd
 ```
 
 </details>
@@ -176,13 +197,13 @@ bdc0462b68405a684620e2a01018ea5fb7563236f6d4bb2de6b07c57c06081d0
 **Windows · PowerShell**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\yunchuan-1.1.0.apk
+Get-FileHash -Algorithm SHA256 .\yunchuan-1.2.0.apk
 ```
 
 **macOS · 终端**
 
 ```sh
-shasum -a 256 yunchuan-1.1.0-ios-selfsigned.ipa
+shasum -a 256 yunchuan-1.2.0-ios-selfsigned.ipa
 ```
 
 </details>
