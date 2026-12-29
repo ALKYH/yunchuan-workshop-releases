@@ -110,14 +110,31 @@
 
 </details>
 
+<details>
+<summary><strong>小林的慢放笔记 · 看看 15 项技术的三步动画</strong></summary>
+
+“包装台一回能包两件。”小林在纸上画了五只小箱子，“头一回剩三只，下一回只来一只。你猜，机器要不要停？”
+
+在「学习」页点技术旁的蓝色播放图标。关掉「连播」，等第一批箱子停稳，数一数传送带上还剩几只，再点下一步。要看清哪封回信先到，可以把那段调到 0.25 倍。回到工厂，试车速度和离开时一样。
+
+<p align="center">
+  <a href="images/tutorial-01-05.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@d711e12b8ef4040bc731288318c1d1594eff9f81/images/tutorial-01-05.png" width="94%" alt="从左到右看砝码换算、包装台余量、水位调节、三次握手和订单分发"></a>
+</p>
+
+[技术 01–05 · 从砝码到工单](images/tutorial-01-05.png)　·　[技术 06–10 · 从让路到授权](images/tutorial-06-10.png)　·　[技术 11–15 · 从读秤到对齐单位](images/tutorial-11-15.png)
+
+</details>
+
 ## 选择体验版
 
 | 设备 | 安装包 | 安装前须知 |
 | --- | --- | --- |
-| iOS 15+ | [v1.1.0 IPA](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0-ios-selfsigned.ipa)<br>18.1 MB | **需要重签**<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/SHA256SUMS) |
-| Android 7.0+ | [v1.1.0 APK](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0.apk)<br>70.2 MB | 调试签名<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/SHA256SUMS) |
+| iOS 15+ | [v1.1.0 IPA](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0-ios-selfsigned.ipa)<br>18.5 MB | **需要重签**<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/SHA256SUMS) |
+| Android 7.0+ | [v1.1.0 APK](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0.apk)<br>72.0 MB | 调试签名<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/SHA256SUMS) |
 
-**两个平台均为 [v1.1.0（构建 27）](https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v1.1.0)**，包含三章、15 项技术、46 步实验、60 批基础练习和 15 次工厂交付。三章提供 168 组情境提示和 15 道可选例题。工厂支持蓝图存档、读档和全厂复验。
+**两个平台均为 [v1.1.0（构建 29）](https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v1.1.0)**，包含三章、15 项技术、46 步实验、60 批基础练习和 15 次工厂交付。三章提供 45 段分步动画、168 组情境提示和 15 道可选例题。工厂支持蓝图存档、读档和全厂复验。
+
+**已安装早期的 1.1.0？** 重新下载构建 29 即可体验三步动画、温室接线练习和操作音效。点「学习」页上方的扬声器可以调音量或减少动画。
 
 ## 备用下载
 
@@ -137,10 +154,10 @@ GitHub 下载慢时，在对应设备这一行任选一条线路。前两条共�
 
 ```text
 yunchuan-1.1.0-ios-selfsigned.ipa
-95c6642a6574d080984c3cfab3cd7f9eb2d5052a907351cea0b0cde2109d3fa3
+6958c93acbf0bf4b0b0ddf8fe858feb7225a57250eea918008d1c99b4c6dc4b0
 
 yunchuan-1.1.0.apk
-0a1566b63ca033184610bc06ced4619e76937fa70f20fc94d9a9fb0f47762ed9
+bdc0462b68405a684620e2a01018ea5fb7563236f6d4bb2de6b07c57c06081d0
 ```
 
 </details>
