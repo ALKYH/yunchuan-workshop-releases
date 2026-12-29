@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.14.0/yunchuan-0.14.0-ios-selfsigned.ipa"><strong>下载 iOS 版 ↓</strong></a>
- 　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.11.0/yunchuan-0.11.0.apk"><strong>下载 Android 版 ↓</strong></a>
+  <a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v1.1.0"><strong>v1.1.0</strong></a>　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0-ios-selfsigned.ipa"><strong>下载 iOS 版 ↓</strong></a>
+ 　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0.apk"><strong>下载 Android 版 ↓</strong></a>
   <br>
   <sub><a href="#备用下载">大陆备用下载</a>　·　<a href="#安装与校验">安装与校验</a>
  　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases">全部版本</a></sub>
@@ -26,14 +26,14 @@
 
 七点开工。你得赶在第一批线坯送来前，让它俩听懂对方的话。
 
-**这是你在云川电机厂接的第一件活。** 拖一台设备到画板上，接好线，试着把铜线拉紧一点，再松一点。等看板上的八次读数都能和小林手里的表对上，他总算可以下班了。
+**这是你在云川电机厂接的第一件活。** 从上栏选一台设备，放在探头和看板之间，接好线，点一下「单步」。等看板上的八次读数都能和小林手里的表对上，他总算可以下班了。
 
 <p align="center">
-  <a href="https://fastly.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/buffer.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/buffer.png" width="31%" alt="峰值进料实验，观察临时仓位对交付量的影响"></a>
-  <a href="https://fastly.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/factory.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/factory.png" width="31%" alt="相机并网，查看蓝图上的张力读数、控制指令和订单"></a>
-  <a href="https://fastly.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/review.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/review.png" width="31%" alt="全厂复验，用当前蓝图复测十次交付的二十批工况"></a>
+  <a href="images/lab-110.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@4107115ee240a48c6a727b03cce76087b568c783/images/lab-110.png" width="31%" alt="给探头挂上砝码，比较格数和拉力"></a>
+  <a href="images/canvas-110.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@4107115ee240a48c6a727b03cce76087b568c783/images/canvas-110.png" width="31%" alt="第一根线接好了，看看哪台设备还在等读数"></a>
+  <a href="images/network-110.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@4107115ee240a48c6a727b03cce76087b568c783/images/network-110.png" width="31%" alt="第三章的五次工厂交付，联锁和质检分头建设"></a>
   <br>
-  <sub>给线坯腾个地方　·　装上质检相机　·　再试一次车</sub>
+  <sub>先试一块砝码　·　再接第一根线　·　带着原厂蓝图进入第三章</sub>
 </p>
 
 ## 老周想再买一台绕线机
@@ -79,21 +79,33 @@
 
 **格。**
 
+## 车已经到了，照片呢？
+
+分厂的车停在库门口。扫码器说货已经齐了，质检台上最后一张照片却只到了一半。小林不敢按放行，司机也接不到下一站的单子。
+
+老周把两根手指按在图纸上，顺着相机和扫码器的线路往上划。到车间门口，两根手指碰到了一起。
+
+**两路消息共用一根光纤。** 你把一部分时间留给照片，条码就得等。可要是把照片压得太小，质检员又看不清铜线上的划痕。
+
+交付第 10 站后，第三章「工业互联网网络」开放。你可以先让老机台开口报数，再沿着这条线查到库门外。临走前别忘了看看分厂的交班簿。刚发出去的一笔记录，怎么出现了两遍？
+
 ---
 
 <details>
 <summary><strong>第一次进厂，从哪里开始？</strong></summary>
 
-打开「学习」，选「量程换算」，做完入门实验和「读懂张力」。接着去「工厂」，点开第一站「换装高精探头」。
+在「学习」页点「新手入门」，从「一格是多少牛顿」开始。做完基础 A「让看板报准张力」，就能去「工厂」接下第一站「换上新探头」。
 
-从上栏拖入设备，把实心圆连到同色的空心圆。点设备可以改设置。蓝线传读数和订单，绿线发指令，琥珀线送物料。黑线会自动标出哪些装置连着同一台机器。
-
-试车停下时，打开「数据」，选中出错的那一拍，在「本拍消息」里点「慢放本拍」。顺着消息走一遍，看看哪一步和你想的不一样。
+- **先试一下。** 改一个设置，猜猜数字会变大还是变小，点「单步」看看。遇到生词可以点小词典，也能直接读对应教材。
+- **练习接线。** 从上栏点选设备，再点空白处放下。实心圆送出消息，空心圆接收。蓝线传读数和订单，绿线发指令，琥珀线送物料。黑线自动标出设备的物理关联。
+- **停下来看一拍。** 点「排查提示」对照期望和实收，定位设备或慢放消息。还没弄明白，可以点「换个例子试试」。不计分，随时能重试。
 
 <p align="center">
-  <a href="https://fastly.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/map.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/map.png" width="31%" alt="第一章工厂交付路线，现场与分厂可以分头建设"></a>
-  <a href="https://fastly.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/replay.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/replay.png" width="31%" alt="第 2 拍丢帧后等待 4 毫秒，随后重发并收到确认"></a>
-  <a href="https://fastly.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/save.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@f189be9c2a5c04792620acbd1afbe66aed170073/images/save.png" width="31%" alt="为不同方案命名存档，再读回改造前的画板"></a>
+  <a href="images/diagnosis-110.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@4107115ee240a48c6a727b03cce76087b568c783/images/diagnosis-110.png" width="31%" alt="第二块砝码标着 8 N，看板却显示 80 N"></a>
+  <a href="images/wiring-110.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@4107115ee240a48c6a727b03cce76087b568c783/images/wiring-110.png" width="31%" alt="在练习区给温度计和显示屏接线"></a>
+  <a href="images/debug-110.png"><img src="https://cdn.jsdelivr.net/gh/ALKYH/yunchuan-workshop-releases@4107115ee240a48c6a727b03cce76087b568c783/images/debug-110.png" width="31%" alt="沿着蓝线找出看板没收到读数的原因"></a>
+  <br>
+  <sub>读数偏大了　·　试接一根蓝线　·　看板没收到数据</sub>
 </p>
 
 </details>
@@ -102,10 +114,10 @@
 
 | 设备 | 安装包 | 安装前须知 |
 | --- | --- | --- |
-| iOS 15+ | [v0.14.0 IPA](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.14.0/yunchuan-0.14.0-ios-selfsigned.ipa)<br>17.7 MB | **需要重签**<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.14.0/SHA256SUMS) |
-| Android | [v0.11.0 APK](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.11.0/yunchuan-0.11.0.apk)<br>65.6 MB | 调试签名<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.11.0/SHA256SUMS) |
+| iOS 15+ | [v1.1.0 IPA](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0-ios-selfsigned.ipa)<br>18.1 MB | **需要重签**<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/SHA256SUMS) |
+| Android 7.0+ | [v1.1.0 APK](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0.apk)<br>70.2 MB | 调试签名<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/SHA256SUMS) |
 
-两个平台都能体验前两章。iOS [v0.14.0](https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v0.14.0) 新增蓝图命名存档、换图前自动备份和全厂复验。Android 当前发布到 [v0.11.0](https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v0.11.0)，暂不含这三项功能。
+**两个平台均为 [v1.1.0（构建 27）](https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v1.1.0)**，包含三章、15 项技术、46 步实验、60 批基础练习和 15 次工厂交付。三章提供 168 组情境提示和 15 道可选例题。工厂支持蓝图存档、读档和全厂复验。
 
 ## 备用下载
 
@@ -113,22 +125,22 @@ GitHub 下载慢时，在对应设备这一行任选一条线路。前两条共�
 
 | 体验版 | 镜像 1 | 镜像 2 | 镜像 3 |
 | --- | --- | --- | --- |
-| iOS v0.14.0 | [线路一](https://gh-proxy.com/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.14.0/yunchuan-0.14.0-ios-selfsigned.ipa) | [线路二](https://gh-proxy.org/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.14.0/yunchuan-0.14.0-ios-selfsigned.ipa) | [线路三](https://ghproxy.monkeyray.net/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.14.0/yunchuan-0.14.0-ios-selfsigned.ipa) |
-| Android v0.11.0 | [线路一](https://gh-proxy.com/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.11.0/yunchuan-0.11.0.apk) | [线路二](https://gh-proxy.org/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.11.0/yunchuan-0.11.0.apk) | [线路三](https://ghfile.geekertao.top/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v0.11.0/yunchuan-0.11.0.apk) |
+| iOS v1.1.0 | [线路一](https://gh-proxy.com/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0-ios-selfsigned.ipa) | [线路二](https://gh-proxy.org/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0-ios-selfsigned.ipa) | [线路三](https://ghproxy.monkeyray.net/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0-ios-selfsigned.ipa) |
+| Android v1.1.0 | [线路一](https://gh-proxy.com/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0.apk) | [线路二](https://gh-proxy.org/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0.apk) | [线路三](https://ghfile.geekertao.top/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v1.1.0/yunchuan-1.1.0.apk) |
 
 [通过 GH-Proxy 查找历史版本](https://gh-proxy.com/#https://github.com/ALKYH/yunchuan-workshop-releases) · [GitHub 原站](https://github.com/ALKYH/yunchuan-workshop-releases/releases)
 
-第三方镜像的可用性随地区和网络变化。下载公开安装包无需登录。安装或重签前，请按下方说明核对文件。
+第三方镜像可能有缓存延迟，可用性随地区和网络变化。下载公开安装包无需登录。安装或重签前，请按下方说明核对文件。
 
 <details>
 <summary>查看这两个安装包的 SHA-256 校验值</summary>
 
 ```text
-yunchuan-0.14.0-ios-selfsigned.ipa
-88d0582a3d859f273da69ee726b18aa6141a9c4d69ac03ae28053b47a0e80747
+yunchuan-1.1.0-ios-selfsigned.ipa
+95c6642a6574d080984c3cfab3cd7f9eb2d5052a907351cea0b0cde2109d3fa3
 
-yunchuan-0.11.0.apk
-f066a71ce524b8e0c44263030d50cef4d08c0155d3933374f5c95f9049d1c6e4
+yunchuan-1.1.0.apk
+0a1566b63ca033184610bc06ced4619e76937fa70f20fc94d9a9fb0f47762ed9
 ```
 
 </details>
@@ -137,7 +149,7 @@ f066a71ce524b8e0c44263030d50cef4d08c0155d3933374f5c95f9049d1c6e4
 
 1. 在「选择体验版」中下载安装包和同一版本的 `SHA256SUMS`，或用上方镜像下载并展开校验值。从[历史版本](https://github.com/ALKYH/yunchuan-workshop-releases/releases)下载时，展开 **Assets**，按文件后缀选择。
 2. 在安装或重签前计算原文件的 SHA-256，与校验文件中**同名文件**那一行逐位比对。如果不一致，请丢弃该文件并重新下载。
-3. **Android** 在设备上打开 APK，按系统提示安装。**iPhone / iPad** 的 IPA 使用自签名，需先用自己的 Apple 开发身份和匹配设备的描述文件重签，再安装到 arm64 真机。
+3. **Android** 在设备上打开 APK，按系统提示安装。同签名旧版可直接覆盖，保留原应用数据。**iPhone / iPad** 的 IPA 使用自签名，需先用自己的 Apple 开发身份和匹配设备的描述文件重签，再安装到 arm64 真机。升级时请沿用原签名身份和应用标识。
 
 <details>
 <summary>在 Windows 或 macOS 上计算 SHA-256</summary>
@@ -147,13 +159,13 @@ f066a71ce524b8e0c44263030d50cef4d08c0155d3933374f5c95f9049d1c6e4
 **Windows · PowerShell**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\yunchuan-0.11.0.apk
+Get-FileHash -Algorithm SHA256 .\yunchuan-1.1.0.apk
 ```
 
 **macOS · 终端**
 
 ```sh
-shasum -a 256 yunchuan-0.14.0-ios-selfsigned.ipa
+shasum -a 256 yunchuan-1.1.0-ios-selfsigned.ipa
 ```
 
 </details>
