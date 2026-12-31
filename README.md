@@ -11,20 +11,32 @@
   <br>
   <a href="https://yunchuan-workshop.vercel.app/"><strong>▶ 直接开工 · Vercel 网页版</strong></a>　·　<a href="https://yunchuan-workshop.vercel.app/versions/"><strong>选择历史版本</strong></a>
   <br>
-  <a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v2.3.0"><strong>v2.3.0</strong></a>　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.3.0/yunchuan-2.3.0-ios-selfsigned.ipa"><strong>下载 iOS 版 ↓</strong></a>
- 　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.3.0/yunchuan-2.3.0.apk"><strong>下载 Android 版 ↓</strong></a>
+  <a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v2.4.0"><strong>v2.4.0</strong></a>　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.4.0/yunchuan-2.4.0-ios-selfsigned.ipa"><strong>下载 iOS 版 ↓</strong></a>
+ 　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.4.0/yunchuan-2.4.0.apk"><strong>下载 Android 版 ↓</strong></a>
   <br>
   <sub><a href="#备用下载">大陆备用下载</a>　·　<a href="#安装与校验">安装与校验</a>
  　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases">全部版本</a></sub>
 </p>
 
-## 第七拍，谁在报警？
+## 今早，渡船停了
+
+往常这时候，你已经在江心了。今天，渡口挂出一块检修牌。等你绕道赶到云川电机厂，老周正站在车间门口等你。
+
+「船上的电机，等着咱这六只线圈。」
+
+小林递给你一只绕松的线圈。翻过昨夜的工票，机号 W1，时间 23:10。再往下一行，张力那一格，空着。
+
+**[v2.4.0 · 接通第一条蓝线](https://yunchuan-workshop.vercel.app/v2.4.0/)**
+
+七幕早班故事约 26 秒。可以暂停、前后翻看，或随时接手试车。已经进过厂？点主页右上角「…」，选「回看早班故事」，不用重开存档。
+
+### 第七拍，谁在报警？
 
 机旁表空了一格，值班室却收到一条「02 号过紧」。小林指着表问老周，刚才连数都没测到，怎么知道线绕紧了？
 
 老周翻出第 2 拍的工票。02 号当时测得 13 N，调节后还有 12 N。现在，沿着那根蓝线追一追。它在哪儿等了这么久？
 
-**v2.3.0 · 听见整座工厂**
+**听见整座工厂**
 
 - **听一听**　验收时每拍通过会轻响一下，失败时音调下滑，整批达标会有收尾音。想安静试车，点主页右上角的扬声器。
 - **查一查**　试车时打开「数据」，选已运行的拍号。在「全厂同拍」点设备，可以从第六章的告警一路查回第一章接好的探头。
@@ -32,11 +44,13 @@
 
 ### 夜班的烘箱
 
-想试试工业烘箱 PID 温控？在 [v2.2.0 网页版](https://yunchuan-workshop.vercel.app/v2.2.0/) 打开「… → 课程更新」，检查后点「下载并应用」。完成第一章或选择「显示完整界面」后，从学习页进入实验。2.3.0 使用新的课程基版，旧在线扩展仅在兼容版本中生效。
+想试试工业烘箱 PID 温控？在 [v2.2.0 网页版](https://yunchuan-workshop.vercel.app/v2.2.0/) 打开「… → 课程更新」，检查后点「下载并应用」。完成第一章或选择「显示完整界面」后，从学习页进入实验。2.3.0 和 2.4.0 使用新的课程基版，旧在线扩展仅在兼容版本中生效。
 
 ### 游玩数据
 
-登录后，你可以在个人面板里打开「分享游玩数据」，帮助我们找到那些没有讲清楚的地方。默认关闭，随时可停。操作按代号统计，包含关卡、设备与字段编号、端口、批次、失败拍次和验收结果。不会上传调参输入值、存档名称或蓝图正文作为分析数据。关闭不影响游玩和云存档。
+想帮我们找到难懂的步骤？游客可以点右上角头像，在登录面板下方打开「分享游客游玩数据」。登录后，个人面板里的「分享游玩数据」单独设置。两项默认都关闭，随时可以停止，不影响游玩和存档。
+
+游客用本机随机代号统计，和账号分开。统计范围包括近 30 天的关卡、设备与字段编号、端口、批次、失败拍次、用时和验收结果。不会把调参输入值、存档名称或蓝图正文作为分析数据上传。关闭游客分享会清空本机待发记录，下次开启使用新代号。
 
 ### 接着上次的工单
 
@@ -100,14 +114,14 @@
 
 **自由模式**　每张工单都配好了一份成品蓝图。选一单直接试车，也可以先拔掉一根线，看看哪台设备最先出问题。改动按工单分别保存，已有画板优先。想恢复原样，点画板右上角的文件夹，选「载入成品蓝图」，替换前会自动备份。
 
-**[现在玩 v2.3.0](https://yunchuan-workshop.vercel.app/v2.3.0/)**　·　[打开 Vercel 版本库](https://yunchuan-workshop.vercel.app/versions/)
+**[现在玩 v2.4.0](https://yunchuan-workshop.vercel.app/v2.4.0/)**　·　[打开 Vercel 版本库](https://yunchuan-workshop.vercel.app/versions/)
 
 网页版免安装，各版本进度分别保存在当前浏览器，和手机安装版独立。清除网站数据会清掉网页存档。
 
 <details>
 <summary><strong>按版本直接进入车间</strong></summary>
 
-[v2.3.0](https://yunchuan-workshop.vercel.app/v2.3.0/)　·　[v2.2.0](https://yunchuan-workshop.vercel.app/v2.2.0/)　·　[v2.1.0](https://yunchuan-workshop.vercel.app/v2.1.0/)　·　[v2.0.0](https://yunchuan-workshop.vercel.app/v2.0.0/)　·　[v1.5.0](https://yunchuan-workshop.vercel.app/v1.5.0/)　·　[v1.4.0](https://yunchuan-workshop.vercel.app/v1.4.0/)　·　[v1.3.0](https://yunchuan-workshop.vercel.app/v1.3.0/)　·　[v1.2.0](https://yunchuan-workshop.vercel.app/v1.2.0/)　·　[v1.1.0](https://yunchuan-workshop.vercel.app/v1.1.0/)　·　[v1.0.0](https://yunchuan-workshop.vercel.app/v1.0.0/)
+[v2.4.0](https://yunchuan-workshop.vercel.app/v2.4.0/)　·　[v2.3.0](https://yunchuan-workshop.vercel.app/v2.3.0/)　·　[v2.2.0](https://yunchuan-workshop.vercel.app/v2.2.0/)　·　[v2.1.0](https://yunchuan-workshop.vercel.app/v2.1.0/)　·　[v2.0.0](https://yunchuan-workshop.vercel.app/v2.0.0/)　·　[v1.5.0](https://yunchuan-workshop.vercel.app/v1.5.0/)　·　[v1.4.0](https://yunchuan-workshop.vercel.app/v1.4.0/)　·　[v1.3.0](https://yunchuan-workshop.vercel.app/v1.3.0/)　·　[v1.2.0](https://yunchuan-workshop.vercel.app/v1.2.0/)　·　[v1.1.0](https://yunchuan-workshop.vercel.app/v1.1.0/)　·　[v1.0.0](https://yunchuan-workshop.vercel.app/v1.0.0/)
 
 [v0.14.0](https://yunchuan-workshop.vercel.app/v0.14.0/)　·　[v0.13.0](https://yunchuan-workshop.vercel.app/v0.13.0/)　·　[v0.12.0](https://yunchuan-workshop.vercel.app/v0.12.0/)　·　[v0.11.0](https://yunchuan-workshop.vercel.app/v0.11.0/)　·　[v0.10.3](https://yunchuan-workshop.vercel.app/v0.10.3/)
 
@@ -123,12 +137,12 @@
 
 | 设备 | 安装包 | 安装前须知 |
 | --- | --- | --- |
-| iOS 15+ | [v2.3.0 IPA](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.3.0/yunchuan-2.3.0-ios-selfsigned.ipa)<br>26.1 MB | **需要重签**<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.3.0/SHA256SUMS) |
-| Android 7.0+ | [v2.3.0 APK](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.3.0/yunchuan-2.3.0.apk)<br>85.8 MB | 同签名可覆盖安装<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.3.0/SHA256SUMS) |
+| iOS 15+ | [v2.4.0 IPA](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.4.0/yunchuan-2.4.0-ios-selfsigned.ipa)<br>26.1 MB | **需要重签**<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.4.0/SHA256SUMS) |
+| Android 7.0+ | [v2.4.0 APK](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.4.0/yunchuan-2.4.0.apk)<br>85.9 MB | 同签名可覆盖安装<br>[校验文件](https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.4.0/SHA256SUMS) |
 
-**两个平台均为 [v2.3.0（构建 42）](https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v2.3.0)**，包含 6 章、60 项技术、66 步概念实验、240 批固定练习和 21 次工厂交付。
+**两个平台均为 [v2.4.0（构建 43）](https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v2.4.0)**，包含 6 章、60 项技术、66 步概念实验、240 批固定练习和 21 次工厂交付。
 
-**从 2.2.0 升级**　手机安装版请沿用原签名，保留应用数据，可继续原来的现场课程和工厂蓝图。网页玩家可回到 [2.2.0](https://yunchuan-workshop.vercel.app/v2.2.0/) 继续旧进度。1.3.0 及更早的课程存档独立保留。
+**从 2.3.0 升级**　手机安装版请沿用原签名，保留应用数据，可继续原来的现场课程和工厂蓝图。网页玩家可回到 [2.3.0](https://yunchuan-workshop.vercel.app/v2.3.0/) 继续旧进度。1.3.0 及更早的课程存档独立保留。
 
 ## 备用下载
 
@@ -136,8 +150,8 @@ GitHub 下载慢时，在对应设备这一行任选一条线路。前两条共�
 
 | 体验版 | 镜像 1 | 镜像 2 | 镜像 3 |
 | --- | --- | --- | --- |
-| iOS v2.3.0 | [线路一](https://gh-proxy.com/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.3.0/yunchuan-2.3.0-ios-selfsigned.ipa) | [线路二](https://gh-proxy.org/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.3.0/yunchuan-2.3.0-ios-selfsigned.ipa) | [线路三](https://ghproxy.monkeyray.net/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.3.0/yunchuan-2.3.0-ios-selfsigned.ipa) |
-| Android v2.3.0 | [线路一](https://gh-proxy.com/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.3.0/yunchuan-2.3.0.apk) | [线路二](https://gh-proxy.org/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.3.0/yunchuan-2.3.0.apk) | [线路三](https://ghfile.geekertao.top/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.3.0/yunchuan-2.3.0.apk) |
+| iOS v2.4.0 | [线路一](https://gh-proxy.com/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.4.0/yunchuan-2.4.0-ios-selfsigned.ipa) | [线路二](https://gh-proxy.org/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.4.0/yunchuan-2.4.0-ios-selfsigned.ipa) | [线路三](https://ghproxy.monkeyray.net/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.4.0/yunchuan-2.4.0-ios-selfsigned.ipa) |
+| Android v2.4.0 | [线路一](https://gh-proxy.com/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.4.0/yunchuan-2.4.0.apk) | [线路二](https://gh-proxy.org/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.4.0/yunchuan-2.4.0.apk) | [线路三](https://ghfile.geekertao.top/https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.4.0/yunchuan-2.4.0.apk) |
 
 [通过 GH-Proxy 查找历史版本](https://gh-proxy.com/#https://github.com/ALKYH/yunchuan-workshop-releases) · [GitHub 原站](https://github.com/ALKYH/yunchuan-workshop-releases/releases)
 
@@ -147,11 +161,11 @@ GitHub 下载慢时，在对应设备这一行任选一条线路。前两条共�
 <summary>查看这两个安装包的 SHA-256 校验值</summary>
 
 ```text
-yunchuan-2.3.0-ios-selfsigned.ipa
-69f0ecd81ec093e291c2640f6af63ab0ba3607975fb5308ae210cc7a3725eecc
+yunchuan-2.4.0-ios-selfsigned.ipa
+0f97829b2ce5d4621af14121183c8c68e72739ef3994eeae8bdf1728f3f00740
 
-yunchuan-2.3.0.apk
-18738f3bcd6c4d2a4318d113cd74bf21800293629ea3530195368a3836b26b3d
+yunchuan-2.4.0.apk
+920bc4195ce1617188f7d54d931ccd84d60fee1e375607ba80c4c2e1ed21a71f
 ```
 
 </details>
@@ -170,13 +184,13 @@ yunchuan-2.3.0.apk
 **Windows · PowerShell**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\yunchuan-2.3.0.apk
+Get-FileHash -Algorithm SHA256 .\yunchuan-2.4.0.apk
 ```
 
 **macOS · 终端**
 
 ```sh
-shasum -a 256 yunchuan-2.3.0-ios-selfsigned.ipa
+shasum -a 256 yunchuan-2.4.0-ios-selfsigned.ipa
 ```
 
 </details>
