@@ -7,6 +7,8 @@
 </p>
 
 <p align="center">
+  <a href="docs/quickstart.pdf"><strong>新手上岗手册 · 9 页图解</strong></a>　·　<a href="https://raw.githubusercontent.com/ALKYH/yunchuan-workshop-releases/main/docs/quickstart.pdf">打开 PDF</a>
+  <br>
   <a href="https://yunchuan-workshop.vercel.app/"><strong>▶ 直接开工 · Vercel 网页版</strong></a>　·　<a href="https://yunchuan-workshop.vercel.app/versions/"><strong>选择历史版本</strong></a>
   <br>
   <a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/tag/v2.2.0"><strong>v2.2.0</strong></a>　·　<a href="https://github.com/ALKYH/yunchuan-workshop-releases/releases/download/v2.2.0/yunchuan-2.2.0-ios-selfsigned.ipa"><strong>下载 iOS 版 ↓</strong></a>
@@ -59,6 +61,8 @@
 **设备试演默认以 1× 播放。** 改量程，看表针偏到哪里。换分拣条件，跟着线圈看看它落进哪只筐。遇到没看清的动作，暂停后拖动分段条，就能反复看这一拍。
 
 ### 从第一根蓝线开始
+
+第一次进车间？翻开[新手上岗手册](docs/quickstart.pdf)，第 2 页带你接好探头，第 4 页讲下一单需要的两项技术。试车突然停了，翻到第 7 页，看看机旁表到底收到了谁的数。
 
 几天前，你刚到云川电机厂。试车台上只有一支探头和一块表。用手指把两个接口连起来，拉紧铜线。表针第一次动起来的时候，你就接下了这座工厂。
 
